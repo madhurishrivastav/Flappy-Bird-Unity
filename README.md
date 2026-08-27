@@ -1,2 +1,2 @@
-# Flappy-Bird-Unity
-Flappy Bird Clone Game made with Unity
+# Fly-Bird-Unity
+Fly Bird Clone Game made with Unity
